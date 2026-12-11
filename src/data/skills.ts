@@ -7,11 +7,11 @@ export interface SkillGroup {
 
 export const skillGroups: SkillGroup[] = [
   {
-    title: { en: 'Full-Stack', es: 'Full-Stack' },
+    title: { en: 'Full-stack', es: 'Full-stack' },
     items: ['JavaScript', 'TypeScript', 'React', 'Node.js', 'HTML / CSS'],
   },
   {
-    title: { en: 'Software Architecture', es: 'Arquitectura de Software' },
+    title: { en: 'Software architecture', es: 'Arquitectura de software' },
     items: [
       'Microservices',
       'API design & integration',
@@ -22,7 +22,7 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    title: { en: 'Applied AI', es: 'IA Aplicada' },
+    title: { en: 'Applied AI', es: 'IA aplicada' },
     items: [
       'Python',
       'TensorFlow / Keras',
@@ -46,7 +46,7 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    title: { en: 'Tools & Infrastructure', es: 'Herramientas e Infraestructura' },
+    title: { en: 'Tools & infrastructure', es: 'Herramientas e infraestructura' },
     items: [
       'Git',
       'Docker',

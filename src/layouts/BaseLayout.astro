@@ -5,6 +5,7 @@ import '@fontsource/ibm-plex-mono/latin-500.css';
 import '../styles/global.css';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import LanguageDetector from '../components/LanguageDetector.astro';
 import { alternatePath, t, type Locale } from '../i18n';
 import { SITE } from '../data/site';
 
@@ -58,6 +59,7 @@ const ogLocaleAlt = locale === 'en' ? 'es_ES' : 'en_US';
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
     {noindex && <meta name="robots" content="noindex" />}
+    {Astro.url.pathname === '/' && <LanguageDetector />}
   </head>
   <body>
     <a class="skip-link" href="#main">{ui.skip}</a>

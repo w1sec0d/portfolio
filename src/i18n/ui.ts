@@ -20,7 +20,6 @@ export interface UIStrings {
     current: string;
   };
   hero: {
-    label: string;
     headline: string;
     support: string;
     viewProjects: string;
@@ -159,8 +158,7 @@ export const ui: Record<Locale, UIStrings> = {
       current: 'Current language',
     },
     hero: {
-      label: 'Software engineering / Full-stack / Applied AI',
-      headline: 'I build software from architecture to deployment.',
+      headline: 'I build software from architecture to deployment',
       support:
         'Full-stack development, distributed systems, and applied AI — focused on turning complex ideas into useful, reliable software.',
       viewProjects: 'View projects',
@@ -173,12 +171,12 @@ export const ui: Record<Locale, UIStrings> = {
     },
     projects: {
       selectedLabel: 'Selected work',
-      selectedTitle: 'Three systems, from architecture to deployment.',
+      selectedTitle: 'A marketplace, a microservices platform, and a model on an ESP32',
       selectedNote:
         'Full-stack product work, distributed architecture, and applied machine learning on constrained hardware.',
       viewAll: 'All projects',
       allLabel: 'Project index',
-      allTitle: 'A complete view of the systems in this portfolio.',
+      allTitle: 'A complete view of the systems in this portfolio',
       allNote:
         'Each entry links to its architecture notes and repositories. More work will be added as it is documented.',
       problem: 'Problem',
@@ -198,18 +196,18 @@ export const ui: Record<Locale, UIStrings> = {
     },
     experience: {
       label: 'Experience',
-      title: 'Code review, AI evaluation, and shipped web work.',
+      title: 'Code review, AI evaluation, and shipped web work',
       note: 'A compact record of the roles that shaped how I build and review software.',
       present: 'Present',
     },
     skills: {
       label: 'Capabilities',
-      title: 'Grounded in systems I have built.',
-      note: 'Grouped by practice, not presented as a wall of tags.',
+      title: 'Grounded in systems I have built',
+      note: 'The tools behind the projects and roles above.',
     },
     contact: {
       label: 'Contact',
-      title: "Let's build something that has to work.",
+      title: "Let's build something that has to work",
       note: 'Open to full-stack, platform, and applied AI roles. Email is the fastest route.',
       email: 'Email',
       socials: 'Social',
@@ -223,7 +221,7 @@ export const ui: Record<Locale, UIStrings> = {
     },
     about: {
       label: 'About',
-      title: 'I care about the whole system, not just the happy path.',
+      title: 'I care about the whole system, not just the happy path',
       intro:
         "I'm a software engineer working across full-stack development, software architecture, and applied AI. I like problems that span the stack: the data, the model, the service boundaries, and the interface someone actually uses.",
       focusLabel: 'Focus',
@@ -305,10 +303,9 @@ export const ui: Record<Locale, UIStrings> = {
       current: 'Idioma actual',
     },
     hero: {
-      label: 'Ingeniería de software / Full-stack / IA aplicada',
-      headline: 'Construyo software desde la arquitectura hasta su implementación.',
+      headline: 'Construyo software desde la arquitectura hasta su implementación',
       support:
-        'Desarrollo Full-Stack, sistemas distribuidos e IA aplicada para convertir ideas complejas en software útil y confiable.',
+        'Desarrollo full-stack, sistemas distribuidos e IA aplicada para convertir ideas complejas en software útil y confiable.',
       viewProjects: 'Ver proyectos',
       downloadCv: 'Descargar CV',
       cvPending: 'PDF pendiente',
@@ -319,12 +316,12 @@ export const ui: Record<Locale, UIStrings> = {
     },
     projects: {
       selectedLabel: 'Trabajo seleccionado',
-      selectedTitle: 'Tres sistemas, de la arquitectura al despliegue.',
+      selectedTitle: 'Un marketplace, una plataforma de microservicios y un modelo en un ESP32',
       selectedNote:
         'Producto full-stack, arquitectura distribuida y aprendizaje automático aplicado en hardware limitado.',
       viewAll: 'Todos los proyectos',
       allLabel: 'Índice de proyectos',
-      allTitle: 'Una vista completa de los sistemas de este portafolio.',
+      allTitle: 'Una vista completa de los sistemas de este portafolio',
       allNote:
         'Cada entrada enlaza a sus notas de arquitectura y repositorios. Se añadirá más trabajo a medida que esté documentado.',
       problem: 'Problema',
@@ -344,18 +341,18 @@ export const ui: Record<Locale, UIStrings> = {
     },
     experience: {
       label: 'Experiencia',
-      title: 'Revisión de código, evaluación de IA y desarrollo web entregado.',
+      title: 'Revisión de código, evaluación de IA y desarrollo web entregado',
       note: 'Un registro compacto de los roles que formaron mi forma de construir y revisar software.',
       present: 'Presente',
     },
     skills: {
       label: 'Capacidades',
-      title: 'Basado en sistemas que he construido.',
-      note: 'Agrupado por práctica, no presentado como un muro de etiquetas.',
+      title: 'Basado en sistemas que he construido',
+      note: 'Las herramientas detrás de los proyectos y roles anteriores.',
     },
     contact: {
       label: 'Contacto',
-      title: 'Construyamos algo que tenga que funcionar.',
+      title: 'Construyamos algo que tenga que funcionar',
       note: 'Abierto a roles full-stack, plataforma e IA aplicada. El correo es la vía más rápida.',
       email: 'Correo',
       socials: 'Social',
@@ -369,7 +366,7 @@ export const ui: Record<Locale, UIStrings> = {
     },
     about: {
       label: 'Sobre mí',
-      title: 'Me importa el sistema completo, no solo el camino feliz.',
+      title: 'Me importa el sistema completo, no solo el camino feliz',
       intro:
         'Soy ingeniero de software y trabajo en desarrollo full-stack, arquitectura de software e IA aplicada. Me gustan los problemas que cruzan todo el stack: los datos, el modelo, los límites entre servicios y la interfaz que alguien realmente usa.',
       focusLabel: 'Enfoque',

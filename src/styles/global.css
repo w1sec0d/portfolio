@@ -103,7 +103,7 @@ h2 {
 h3 {
   font-size: var(--step-1);
   line-height: 1.25;
-  letter-spacing: -0.01em;
+  letter-spacing: 0;
 }
 
 p {
@@ -173,7 +173,7 @@ samp {
 .section-head .section-note {
   max-width: 34ch;
   color: var(--muted);
-  font-size: 0.975rem;
+  font-size: 1rem;
 }
 
 /* =========================================================
@@ -183,9 +183,7 @@ samp {
   font-family: var(--font-mono);
   font-size: var(--step--1);
   font-weight: 400;
-  letter-spacing: 0.1em;
   line-height: 1.4;
-  text-transform: uppercase;
   color: var(--muted);
 }
 
@@ -217,16 +215,14 @@ samp {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.55rem;
-  padding: 0.85rem 1.15rem;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
   border: 1px solid transparent;
   border-radius: var(--radius);
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
   font-weight: 500;
-  letter-spacing: 0.08em;
-  line-height: 1;
-  text-transform: uppercase;
+  line-height: 1.25rem;
   cursor: pointer;
   transition:
     background-color 0.18s ease,
@@ -268,8 +264,7 @@ samp {
 }
 
 .btn .btn-note {
-  font-size: 0.66rem;
-  letter-spacing: 0.04em;
+  font-size: 0.75rem;
   opacity: 0.75;
 }
 
@@ -293,13 +288,11 @@ samp {
   top: 0.75rem;
   left: 0.75rem;
   z-index: 200;
-  padding: 0.7rem 1rem;
+  padding: 0.75rem 1rem;
   background: var(--orange);
   color: var(--on-orange);
   font-family: var(--font-mono);
-  font-size: 0.78rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: 0.75rem;
   transform: translateY(-150%);
   transition: transform 0.15s ease;
 }
@@ -315,7 +308,7 @@ samp {
 @keyframes rise {
   from {
     opacity: 0;
-    transform: translateY(14px);
+    transform: translateY(12px);
   }
   to {
     opacity: 1;
@@ -329,15 +322,15 @@ samp {
   }
 
   .reveal-2 {
-    animation-delay: 0.09s;
+    animation-delay: 0.08s;
   }
 
   .reveal-3 {
-    animation-delay: 0.18s;
+    animation-delay: 0.16s;
   }
 
   .reveal-4 {
-    animation-delay: 0.27s;
+    animation-delay: 0.24s;
   }
 }
 

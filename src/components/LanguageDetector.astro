@@ -1,0 +1,30 @@
+---
+// One-time language detection, rendered only on the EN home (`/`).
+// Respects an explicit choice stored by LanguageSwitcher and does nothing
+// when localStorage is unavailable (private mode / storage blocked).
+---
+<script is:inline>
+  (() => {
+    try {
+      if (localStorage.getItem('language-detected')) return;
+      localStorage.setItem('language-detected', '1');
+    } catch {
+      return;
+    }
+
+    const languages =
+      navigator.languages && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || 'en'];
+    const primary = String(languages[0] || 'en').toLowerCase();
+    const detected = primary.startsWith('es') ? 'es' : 'en';
+
+    try {
+      localStorage.setItem('preferred-locale', detected);
+    } catch {}
+
+    if (detected === 'es') {
+      window.location.replace('/es/');
+    }
+  })();
+</script>

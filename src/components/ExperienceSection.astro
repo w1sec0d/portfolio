@@ -31,8 +31,7 @@ const entries = showAll ? experience : experience.filter((entry) => entry.featur
             </div>
             <div class="entry-body">
               <h3>
-                {entry.role[locale]}
-                <span class="entry-org">/ {entry.org}</span>
+                {entry.role[locale]} <span class="entry-org">/ {entry.org}</span>
               </h3>
               <p class="entry-location mono">{entry.location[locale]}</p>
               <ul class="entry-bullets">
@@ -61,10 +60,11 @@ const entries = showAll ? experience : experience.filter((entry) => entry.featur
 
   .entry-period {
     display: flex;
+    align-self: start;
     align-items: center;
-    gap: 0.55rem;
-    padding-top: 0.2rem;
-    font-size: 0.7rem;
+    gap: 0.5rem;
+    padding-top: 0.25rem;
+    font-size: 0.75rem;
     color: var(--muted);
   }
 
@@ -73,7 +73,6 @@ const entries = showAll ? experience : experience.filter((entry) => entry.featur
     height: 6px;
     border-radius: 50%;
     background: var(--orange);
-    box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.12);
     flex: none;
   }
 
@@ -88,15 +87,15 @@ const entries = showAll ? experience : experience.filter((entry) => entry.featur
   }
 
   .entry-location {
-    margin-top: 0.35rem;
-    font-size: 0.68rem;
+    margin-top: 0.25rem;
+    font-size: 0.75rem;
     color: var(--muted-dim);
   }
 
   .entry-bullets {
     display: grid;
-    gap: 0.45rem;
-    margin-top: 0.9rem;
+    gap: 0.5rem;
+    margin-top: 1rem;
     color: var(--muted);
     font-size: 0.96rem;
   }
@@ -113,13 +112,13 @@ const entries = showAll ? experience : experience.filter((entry) => entry.featur
     top: 0.68em;
     width: 5px;
     height: 1px;
-    background: var(--orange);
+    background: var(--border-strong);
   }
 
   @media (max-width: 720px) {
     .entry {
       grid-template-columns: 1fr;
-      gap: 0.6rem;
+      gap: 0.5rem;
     }
   }
 </style>

@@ -75,3 +75,6 @@ to the original SVG diagrams; CyclingSafety uses its poster gallery.
 All copy lives in `src/data/` and `src/i18n/`. Every visible string exists in
 both English and Spanish. Do not add fabricated metrics, testimonials, dates,
 or links.
+
+The EN home redirects Spanish-language browsers to `/es/` once; the EN/ES
+switcher remembers an explicit choice.

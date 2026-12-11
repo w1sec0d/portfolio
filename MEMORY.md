@@ -14,14 +14,16 @@ Living ledger. Update when a decision, asset, or open question changes.
 - No horizontal overflow at 320 px, 390 px, 768 px, or 1440 px.
 - Production bundle: 13 pages, 0 client JS, 7 font files (Latin subsets).
 - Live at https://carlosramirez.app (Worker `portfolio`, custom domain
-  attached, version `51672a1b-...`, deployed 2026-10-24).
+  attached, version `bc1af57b-...`, deployed 2026-10-24).
+- Language auto-detection on `/`: Spanish browsers redirect once to `/es/`;
+  the EN/ES switcher stores an explicit preference.
 - Deploy config: `wrangler.deploy.jsonc` (static assets, `404-page`,
   observability, custom domain); `npm run deploy` uses it.
 - `wrangler deploy --dry-run --config wrangler.deploy.jsonc` reads 58 files.
 - OG image: `public/og.png` (1200×630, rendered from `public/og.svg`) wired
   to `og:image` / `twitter:image`.
 - CV PDFs supplied: EN `public/cv/carlos-ramirez-cv.pdf` (2 pages) and ES
-  `public/cv/carlos-ramirez-cv-es.pdf` (3 pages); each locale links to its own
+  `public/cv/carlos-ramirez-cv-es.pdf` (2 pages); each locale links to its own
   file and both serve as `application/pdf`.
 - Portrait supplied at `public/images/carlos-ramirez.webp` (640×800, 4:5 crop
   from the supplied `profile.webp`); the hero renders the real photo.
@@ -47,6 +49,8 @@ Living ledger. Update when a decision, asset, or open question changes.
   `carlosramirez.app` zone and `portfolio` Worker belong to that account.
 - The old root site on the domain was replaced by the Astro `dist`; only the
   apex custom domain is configured (`www` intentionally not enabled).
+- Language auto-detection is enabled on `/` only; `/es/` and deep links never
+  redirect. The EN/ES switcher stores an explicit preference.
 - Portrait is the supplied photo; `PortraitFrame` falls back to a placeholder
   if the file is removed.
 - Project galleries live in `src/data/projects.ts` under `gallery`; the card

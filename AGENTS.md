@@ -60,6 +60,11 @@ glassmorphism, stock imagery, fake terminals, and decorative motion.
 - Add a page in both `src/pages/` and `src/pages/es/`; update
   `alternatePath()` if the route shape changes.
 - No mixed-language copy. Technical proper nouns and acronyms are fine.
+- Language detection: on the EN home only, a one-time inline script redirects
+  Spanish-language browsers to `/es/` when no explicit choice is stored. The
+  switcher writes `language-detected`/`preferred-locale`; detection is skipped
+  when storage is unavailable. This is a deliberate exception to the original
+  "explicit selection" preference.
 - Preserve the CyclingSafety caveats: quantization conversion vs. ESP32 field
   accuracy, and overlapping-window leakage in exploratory metrics.
 

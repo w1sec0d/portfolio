@@ -72,8 +72,8 @@ export const projects: Project[] = [
     slug: 'ciclomart',
     name: 'CicloMart',
     category: {
-      en: 'Full-Stack Development',
-      es: 'Desarrollo Full-Stack',
+      en: 'Full-stack development',
+      es: 'Desarrollo full-stack',
     },
     summary: {
       en: 'A bicycle marketplace for buying and selling bikes and cycling spare parts, built around trust and fast discovery.',
@@ -190,8 +190,8 @@ export const projects: Project[] = [
     slug: 'courseclash',
     name: 'CourseClash',
     category: {
-      en: 'Software Architecture',
-      es: 'Arquitectura de Software',
+      en: 'Software architecture',
+      es: 'Arquitectura de software',
     },
     year: '2025',
     summary: {
@@ -289,7 +289,7 @@ export const projects: Project[] = [
     name: 'CyclingSafety',
     category: {
       en: 'Applied AI, TinyML & IoT',
-      es: 'IA Aplicada, TinyML e IoT',
+      es: 'IA aplicada, TinyML e IoT',
     },
     year: '2026',
     summary: {
